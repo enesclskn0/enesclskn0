@@ -1,16 +1,19 @@
-## Hi there 👋
+<h1 hizala="merkez">Merhaba 👋, ben ENE S</h1>
+<h3 hizala="merkez">merhaba</h3>
 
-<!--
-**enesclskn0/enesclskn0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p hizalama="sol"> <img src="https://komarev.com/ghpvc/?username=enesclskn0&label=Profile%20views&color=0e75b6&style=flat" alt="enesclskn0" /> </p>
 
-Here are some ideas to get you started:
+<h3 hizala="sol">Bana bağlan:</h3>
+<p hizala="sol">
+<a href="https://linkedin.com/in/enesclskn0" hedef="boş"><img hizalama="merkez" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="enesclskn0" yükseklik="30" genişlik="40" /></a>
+<a href="https://discord.gg/enes" hedef="boş"><img hizalama="merkez" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="enes" yükseklik="30" genişlik="40" /></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3 align="left">Diller ve Araçlar:</h3>
+<p hizala="sol"> <a href="https://www.arduino.cc/" target="_blank" rel= "noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino "genişlik="40" yükseklik="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel= "noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt=" karıştırıcı "genişlik="40" yükseklik="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel= "noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" genişlik="40" yükseklik="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" genişlik="40" yükseklik="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" genişlik="40" yükseklik="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel= "noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git "genişlik="40" yükseklik="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel= "noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" genişlik="40" yükseklik="40"/> </a> <a href="https://www.java.com" target="_blank" rel= "noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" genişlik="40" yükseklik="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" genişlik="40" yükseklik="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" genişlik="40" yükseklik="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" genişlik="40" yükseklik="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" genişlik="40" yükseklik="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="birlik" genişlik="40" yükseklik="40"/> </a> </p>
+
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=enesclskn0&show_icons=true&locale=en&layout=compact" alt= "enesclskn0" /></p>
+
+<p> <img align="center" src="https://github-readme-stats.vercel.app/api?username=enesclskn0&show_icons=true&locale=en" alt= "enesclskn0" /></p>
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=enesclskn0&" alt= "enesclskn0" /></p>
